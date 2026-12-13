@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy · Airport Autopilot</title>
-<meta name="description" content="Privacy policy of Airport Autopilot (机场搭子): the app collects no personal data.">
+<meta name="description" content="Privacy policy of Airport Autopilot (机场搭子): no personal data collected, optional anonymous gameplay statistics only.">
 <style>
   :root {
     --bg: #f6f7f9; --surface: #ffffff; --text: #18202c; --muted: #566273; --line: #dfe3e9;
@@ -58,13 +58,14 @@
 
 <section id="en" lang="en">
 <h1>Privacy Policy</h1>
-<p class="meta">Airport Autopilot for iPhone and iPad · Effective 2026-11-22</p>
+<p class="meta">Airport Autopilot for iPhone and iPad · Effective 2026-12-13</p>
 
 <div class="summary">
   <strong>In short</strong>
   <ul>
-    <li>The app does not collect personal data. There is no account, no advertising, no analytics and no tracking.</li>
+    <li>The app does not collect personal data. There is no account, no advertising and no cross-app tracking.</li>
     <li>Your saved game and settings stay on your device. If you are signed in to iCloud, your saved game is also synced to your own iCloud, so you can carry on on another device.</li>
+    <li>From version 2.8, the app sends anonymous gameplay statistics (such as airport progress, session duration and purchase tier) to our own server to help improve game balance. You can turn this off at any time in <em>Settings → Privacy</em>.</li>
     <li>Purchases are handled by Apple. We never see your payment details.</li>
     <li>The AI manager runs on your device. The app sends nothing to a cloud AI.</li>
   </ul>
@@ -76,9 +77,9 @@
 <h2>2. What the app does not do</h2>
 <ul>
   <li>It does not ask you to create an account or sign in.</li>
-  <li>It contains no analytics, crash-reporting, advertising or tracking software, from us or from anyone else.</li>
-  <li>It does not ask for your location, contacts, photos, camera or microphone, and it does not send notifications.</li>
-  <li>We do not run a server for the app. So we do not receive or keep any information about you or about how you play.</li>
+  <li>It contains no advertising, third-party analytics or cross-app tracking software.</li>
+  <li>It does not ask for your location, contacts, photos, camera or microphone. Optional daily play reminders are scheduled locally on your device only if you turn them on.</li>
+  <li>We do not collect your name, email address, Apple Account or advertising identifier (IDFA), and our server does not log IP addresses.</li>
 </ul>
 
 <h2>3. What stays on your device</h2>
@@ -92,49 +93,55 @@
 <p><strong>iCloud saves.</strong> If your device is signed in to iCloud, the app keeps your saved game (only the saved game, not your settings or the log) in this app's private space in your own iCloud account, so you can carry on playing on another iPhone or iPad. Only your Apple Account can read it; we cannot see or reach it. When two devices have different progress, the game asks you which one to use and keeps the other on the device as a backup. Without iCloud, your saved game stays on the device only. To delete the saved game from iCloud: Settings → [your name] → iCloud → Manage Storage → Airport Autopilot.</p>
 <p>Your saved game and settings can be included in your device's iCloud or computer backups. Those backups are controlled by you and Apple. Deleting the app deletes everything it stored. <em>Settings → Start over</em> resets your airport's progress.</p>
 
-<h2>4. In-app purchases</h2>
+<h2>4. Anonymous usage statistics (from version 2.8)</h2>
+<p>To help us see where players get stuck and improve game balance, the app sends anonymous gameplay statistics to our own server (<code>https://yukilab.si</code>). The data includes a random installation ID generated on your device (reset if you delete and reinstall the app), game progress milestones, purchase tier status, app and OS version, device model category and basic performance metrics such as session length and flights handled.</p>
+<p>This data is not linked to your identity, contains no personal information or IP logs, and is never shared with third parties or used for advertising or cross-app tracking. You can turn it off anytime in <em>Settings → Privacy → Anonymous usage stats</em>; doing so stops future uploads and clears any unsent events on your device.</p>
+
+<h2>5. In-app purchases</h2>
 <p>Purchases are made through Apple's App Store. Apple processes the payment. We never receive your name, your payment details or your Apple Account. The app uses Apple's StoreKit to check which of our items your Apple Account owns, so it can unlock them and restore them. Apple gives developers aggregated reports (such as numbers of sales and downloads) that do not identify individual players. Apple's handling of your information is described in <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
 
-<h2>5. The AI manager</h2>
+<h2>6. The AI manager</h2>
 <p>The in-game AI manager is a set of rules built into the app. It works on every device, also offline. On supported devices with iOS 26 or later and Apple Intelligence turned on, the app also uses Apple's on-device language model (the Foundation Models framework) to rank options and to write short in-game comments. The model receives only game information, such as flights, stands and ground crews. It never receives personal information, and it runs on your device. The app does not send game data or personal data to any cloud AI service.</p>
 
-<h2>6. Radio voices</h2>
+<h2>7. Radio voices</h2>
 <p>The tower radio is spoken by your device's built-in speech synthesis. The app does not use the microphone.</p>
 
-<h2>7. Network connections</h2>
+<h2>8. Network connections</h2>
 <p>The app connects to Apple's App Store (StoreKit) to show prices, make purchases and restore them.</p>
 <p>When you are signed in to iCloud, the app uploads and downloads your saved game through Apple's iCloud (CloudKit). It goes only to your own iCloud.</p>
+<p>When anonymous usage statistics are enabled (version 2.8 and later), the app sends anonymous event batches over HTTPS to our own server at <code>https://yukilab.si</code>, which does not record client IP addresses.</p>
 
 <div>
 <p>To show Innsbruck's real weather, the app also downloads the latest public weather report (METAR) for Innsbruck Airport (LOWI) from <a href="https://aviationweather.gov">aviationweather.gov</a>, a service of the U.S. National Weather Service (NOAA). It does this when a game starts and every 30 minutes while you play. The request (<code>https://aviationweather.gov/api/data/metar?ids=LOWI&amp;format=json</code>) asks only for Innsbruck's report and identifies the app only by the fixed name “ai-airport-game/0.1”, the same for every player. It contains no personal data, no device or user identifiers and nothing about your game. Like any internet request, it shows your device's IP address to that service, which handles it under <a href="https://www.weather.gov/privacy">its own privacy policy</a>. We do not receive it. When your device is offline, the game uses default weather.</p>
 </div>
 
-<h2>8. Children</h2>
-<p>The app does not collect personal information from anyone, including children.</p>
+<h2>9. Children</h2>
+<p>The app does not collect personal information from anyone, including children. Anonymous usage statistics contain no personal identifiers and are never used for tracking or profiling.</p>
 
-<h2>9. Your choices</h2>
-<p>Because the app does not collect personal data, we hold no such data about you to show, correct or delete. You can remove everything the app stored on your device by deleting the app. For information Apple holds about your purchases, please contact Apple.</p>
+<h2>10. Your choices</h2>
+<p>Because the app does not collect personal data, we hold no personal information that identifies you. You can turn off anonymous usage statistics anytime in <em>Settings → Privacy → Anonymous usage stats</em>, which immediately deletes any unsent events queued on your device. You can remove everything the app stored locally by deleting the app. For information Apple holds about your purchases, please contact Apple.</p>
 <p>If you email us, we receive your email address and your message. We use them only to answer you, we do not share them, and we delete them when they are no longer needed for your request (at the latest after 12 months). You can ask us to delete them sooner. If you live in the EU, the EEA or the UK, you can also complain to your local data protection authority.</p>
 
-<h2>10. This website</h2>
+<h2>11. This website</h2>
 <p>These pages are hosted by GitHub Pages. They use no cookies, no analytics and no content from other websites. The host records visitors' IP addresses for security purposes (<a href="https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages">GitHub Pages documentation</a>).</p>
 
-<h2>11. Changes</h2>
-<p>If this policy changes, we will update this page and the date at the top. If a future version of the app ever collects data, we will update this policy and the App Store privacy information before that version is released.</p>
+<h2>12. Changes</h2>
+<p>If this policy changes, we will update this page and the date at the top. If a future version changes what data is handled or begins collecting personal data, we will update this policy and the App Store privacy information before that version is released.</p>
 
-<h2>12. Contact</h2>
+<h2>13. Contact</h2>
 <p>Caspian · caspianchan3@gmail.com</p>
 </section>
 
 <section id="zh" lang="zh-Hans">
 <h1>隐私政策</h1>
-<p class="meta">机场搭子（Airport Autopilot），适用于 iPhone 和 iPad · 生效日期 2026-11-22</p>
+<p class="meta">机场搭子（Airport Autopilot），适用于 iPhone 和 iPad · 生效日期 2026-12-13</p>
 
 <div class="summary">
   <strong>简单说</strong>
   <ul>
-    <li>本 App 不收集个人数据：没有账号，没有广告，没有统计，不做追踪。</li>
+    <li>本 App 不收集个人数据：没有账号，没有广告，不做跨 App 追踪。</li>
     <li>存档和设置留在你的设备上；如果你登录了 iCloud，存档还会同步到你自己的 iCloud，方便换设备接着玩。</li>
+    <li>从 2.8 版本起，本 App 会向我们自己的服务器发送匿名游戏进度统计（如关卡进度、游玩时长、内购档位），用于改进游戏平衡；你可随时在「设置 → 隐私」中关闭。</li>
     <li>购买由 Apple 处理，我们看不到你的付款信息。</li>
     <li>AI 经理在你的设备上运行，App 不把任何东西发给云端 AI。</li>
   </ul>
@@ -146,9 +153,9 @@
 <h2>2. 本 App 不做的事</h2>
 <ul>
   <li>不需要注册账号，也不需要登录。</li>
-  <li>不含任何统计、崩溃上报、广告或追踪软件，我们自己的和第三方的都没有。</li>
-  <li>不申请定位、通讯录、照片、相机、麦克风权限，也不发通知。</li>
-  <li>我们没有为本 App 架设服务器，所以收不到、也不保存任何关于你或你怎么玩的信息。</li>
+  <li>不含任何广告、第三方统计或跨 App 追踪软件。</li>
+  <li>不申请定位、通讯录、照片、相机、麦克风权限；仅在你主动开启时，才会在本机安排每日游玩提醒通知。</li>
+  <li>不收集你的姓名、邮箱、Apple 账户或广告标识符（IDFA），我们的统计服务器也不记录访问者 IP 地址。</li>
 </ul>
 
 <h2>3. 留在设备上的内容</h2>
@@ -162,37 +169,42 @@
 <p><strong>iCloud 存档。</strong>如果你的设备登录了 iCloud，本 App 会把游戏存档（只有存档，不含设置和日志）放进你自己 iCloud 账户里属于本 App 的私有空间，方便你在别的 iPhone 或 iPad 上接着玩。这份存档只有你的 Apple 账户能读，我们看不到，也碰不到。两台设备的进度不一样时，游戏会让你选用哪一份，另一份留在设备上作备份。没登录 iCloud 时，存档只存在本机。要删掉 iCloud 里的存档：iPhone「设置 → [你的名字] → iCloud → 管理储存空间 → 机场搭子」。</p>
 <p>存档和设置可能会随设备的 iCloud 或电脑备份一起备份，这些备份由你和 Apple 管理。删除 App 就会删除它存的全部内容；在「设置 → 重新开始」可以清空当前机场的进度。</p>
 
-<h2>4. App 内购买</h2>
+<h2>4. 匿名使用统计（2.8 起）</h2>
+<p>为了了解玩家通常在哪一步遇到困难并改进游戏平衡，本 App 会向我们自己的服务器（<code>https://yukilab.si</code>）发送匿名游戏统计。发送内容包括：设备本地生成的随机安装 ID（卸载重装即重置）、游戏进度里程碑、内购解锁状态、App 与系统版本、设备型号类别，以及单局时长和调度架次等基础性能数据。</p>
+<p>这些数据不关联你的个人身份、不含个人信息或 IP 日志，也不会共享给第三方，更不用于广告或跨 App 追踪。你可随时在「设置 → 隐私 → 匿名使用统计」中关闭；关闭后会立即停止发送，并清空设备上尚未上传的本地缓存事件。</p>
+
+<h2>5. App 内购买</h2>
 <p>购买通过 Apple 的 App Store 完成，付款由 Apple 处理。我们拿不到你的姓名、付款信息或 Apple 账户。本 App 用 Apple 的 StoreKit 查询你的 Apple 账户拥有哪些我们的商品，以便解锁和恢复购买。Apple 给开发者的是汇总报表（例如销量、下载量），无法识别到个人。Apple 如何处理你的信息，请看 <a href="https://www.apple.com/legal/privacy/">Apple 隐私政策</a>。</p>
 
-<h2>5. AI 经理</h2>
+<h2>6. AI 经理</h2>
 <p>游戏里的 AI 经理是内置在 App 里的一套规则，所有设备都能用，离线也能用。在装有 iOS 26 或更新版本、并已打开 Apple 智能的受支持设备上，本 App 还会调用 Apple 的设备端语言模型（Foundation Models 框架），用来给候选操作排序、写几句游戏内的点评。模型只拿到游戏信息（航班、机位、地勤等），从不拿到个人信息，而且在你的设备上运行。本 App 不会把游戏数据或个人数据发给任何云端 AI 服务。</p>
 
-<h2>6. 无线电语音</h2>
+<h2>7. 无线电语音</h2>
 <p>塔台无线电由设备自带的语音合成朗读。本 App 不使用麦克风。</p>
 
-<h2>7. 联网</h2>
+<h2>8. 联网</h2>
 <p>本 App 会连接 Apple 的 App Store（StoreKit），用来显示价格、购买和恢复购买。</p>
 <p>登录了 iCloud 时，本 App 会通过 Apple 的 iCloud（CloudKit）上传、下载你的存档，内容只进你自己的 iCloud。</p>
+<p>开启匿名使用统计时（2.8 及以上版本），本 App 会通过 HTTPS 向我们自己的服务器（<code>https://yukilab.si</code>）发送匿名事件批次；该服务器不记录客户端 IP 地址。</p>
 
 <div>
 <p>为了显示因斯布鲁克的真实天气，本 App 还会从美国国家海洋和大气管理局（NOAA）下属国家气象局（NWS）的 <a href="https://aviationweather.gov">aviationweather.gov</a> 下载因斯布鲁克机场（LOWI）最新的公开天气报文（METAR）：开局时一次，游戏进行中每 30 分钟一次。请求（<code>https://aviationweather.gov/api/data/metar?ids=LOWI&amp;format=json</code>）只查询因斯布鲁克的报文，只用固定名称“ai-airport-game/0.1”标明来自本 App（所有玩家都一样）；其中没有个人数据、没有设备或用户标识，也没有你的游戏内容。和所有联网请求一样，对方会看到你设备的 IP 地址，并按<a href="https://www.weather.gov/privacy">它自己的隐私政策</a>处理；我们收不到。设备离线时，游戏使用默认天气。</p>
 </div>
 
-<h2>8. 儿童</h2>
-<p>本 App 不收集任何人的个人信息，包括儿童。</p>
+<h2>9. 儿童</h2>
+<p>本 App 不收集任何人的个人信息，包括儿童。匿名使用统计不含任何可识别个人的信息，也不用于追踪或画像。</p>
 
-<h2>9. 你的选择</h2>
-<p>本 App 不收集个人数据，所以我们手里没有关于你的这类数据可供查看、更正或删除。删除 App 即可清除它在设备上存的全部内容。Apple 保存的购买记录，请联系 Apple。</p>
+<h2>10. 你的选择</h2>
+<p>本 App 不收集可识别你身份的个人数据。你可随时在「设置 → 隐私 → 匿名使用统计」中关闭统计开关，关闭后会立即删除设备本地尚未发送的统计事件。删除 App 即可清除它在设备上存的全部内容。Apple 保存的购买记录，请联系 Apple。</p>
 <p>如果你给我们发邮件，我们会收到你的邮箱地址和邮件内容，只用来回复你，不给任何人；处理完不再需要时删除（最迟 12 个月后）。你也可以要求我们提前删除。如果你在欧盟、欧洲经济区或英国，也可以向当地的数据保护机构投诉。</p>
 
-<h2>10. 本网站</h2>
+<h2>11. 本网站</h2>
 <p>这些页面托管在 GitHub Pages。页面不用 Cookie、不做统计、不加载其他网站的内容。托管方出于安全目的会记录访问者的 IP 地址（见 <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages">GitHub Pages 说明</a>）。</p>
 
-<h2>11. 变更</h2>
-<p>本政策如有变更，我们会更新本页和顶部日期。如果将来某个版本开始收集数据，我们会在该版本发布之前更新本政策和 App Store 上的隐私信息。</p>
+<h2>12. 变更</h2>
+<p>本政策如有变更，我们会更新本页和顶部日期。如果将来某个版本变更数据处理方式或开始收集个人数据，我们会在该版本发布之前更新本政策和 App Store 上的隐私信息。</p>
 
-<h2>12. 联系我们</h2>
+<h2>13. 联系我们</h2>
 <p>Caspian · caspianchan3@gmail.com</p>
 </section>
 
